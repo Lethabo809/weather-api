@@ -11,7 +11,7 @@ def client():
         yield client
 
 
-# ── Root & Health ──────────────────────────────
+
 
 def test_index_returns_200(client):
     response = client.get("/")
@@ -29,7 +29,7 @@ def test_health_check(client):
     assert "timestamp" in data
 
 
-# ── /weather endpoint ──────────────────────────
+
 
 def test_weather_missing_city(client):
     response = client.get("/weather")
@@ -51,7 +51,7 @@ def test_weather_valid_city(client):
     assert "condition" in data["current"]
 
 
-# ── /forecast endpoint ─────────────────────────
+
 
 def test_forecast_missing_city(client):
     response = client.get("/forecast")
@@ -66,7 +66,6 @@ def test_forecast_valid_city(client):
     assert "date" in data["forecast"][0]
 
 
-# ── Helper function ────────────────────────────
 
 def test_weather_code_clear_sky():
     assert interpret_weather_code(0) == "Clear sky"

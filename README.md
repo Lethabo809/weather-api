@@ -158,12 +158,13 @@ pytest test_app.py -v
 
 ```
 weather-api/
-├── app.py              # Main Flask application
-├── test_app.py         # Unit tests
-├── requirements.txt    # Python dependencies
+├── app.py              
+├── test_app.py         
+├── requirements.txt   
+├── templates/
+│   └── index.html      
 ├── .gitignore
 └── README.md
-```
 
 ---
 
@@ -171,10 +172,8 @@ weather-api/
 
 **Lethabo Sekgobela**  
 BSc Computer Science — University of the Witwatersrand  
-[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
+[GitHub](https://github.com/Lethabo809) · 
 
 ---
 
-## License
 
-MIT License — free to use and modify.
